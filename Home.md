@@ -1,4 +1,37 @@
-Welcome to the walkertrekker-api wiki!
+# Welcome to the walkertrekker-api wiki!
+
+**Last Update: 10/05/2019**
+
+This wiki is intended for EyeCue Lab interns working on the Walkertreker project, an app built in React Native for iOS and Android. **This wiki only covers the broad scope of the project's api and all relevant tools and to-dos to get you developing as fast as possible.** If you do not know a technology used, go find their docs and learn! **Also, please add to this wiki, or udpate it as needed!**
+
+**The hope is that if you follow along with this Wiki, step by step, you'll be pretty well off in terms of understanding this project. Check out the [walkertreker Wiki](https://github.com/eyecuelab/walkertreker/wiki) for everything about the front-end!**
+
+# This Wiki Covers
+
+* Setting Up Your Dev Environment
+* Setting up A Local PostgreSQL Database: [Postgres.app](https://postgresapp.com/)
+* Migrating the Remote Database to your Local pgAdmin4 
+* Navigating pgAdmin4: Tips and Tricks
+* Explaining the Redirect
+* Events, Explained: Using CronRunnner & force random events
+* Working with Postman/ApiDoc
+* Debugging the API
+* Publishing to Heroku/Apidoc
+
+
+# Overview of the Stack:
+The Walkertrekker-api:
+
+* is **hosted on [Heroku](https://www.heroku.com)**, along with the database and CronRunner 
+* uses a **[PostgreSQL](https://www.postgresql.org/) database** 
+* uses [pgAdmin4](https://www.pgadmin.org/) for managing the database
+* uses Heroku's **[CronRunner](https://cronrunner.com)** to manage events
+* uses **[socket.io](https://socket.io/)** to provide a bi-directional communication channel between a client and a server.  
+* employs [apidoc](https://walkertrekker.herokuapp.com/doc/index.html) (hosted Heroku) and a [Postman Group](https://www.getpostman.com/) (you'll need to ask for access) to test HTML requests to the api
+* uses [Node.JS](https://nodejs.org/en/) as the back-end server language
+* uses [Sequelize](https://sequelize.org/) for Object Relational Mapping (ORM), the process of mapping between objects and relational database systems
+* **And SO MUCH MORE!** Look in the package.json to learn about all the dependencies 
+
 
 To-Do
 - setting up Postgres environment
