@@ -12,5 +12,29 @@ The 'remote' api is hosted on Heroku, and is the published version of the Github
 
 **Go to the [walkertrekker wiki](https://github.com/eyecuelab/walkertreker/wiki) to learn how to set up your dev environment for the front-end**
 
-# 3. Setting up PostgreSQL
+# 3. Download Node.Js and Heroku CLI
+Follow along the instructions:
+* [Node.JS](https://nodejs.org/en/)
+* [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
+
+# 4. Setting up PostgreSQL
+There are a few ways to install PostgreSQL and a few different admin tools. Below are the methods we used:
+* Install PostgreSQL via [Postgres.app](https://postgresapp.com/)
+* Install [pgAdmin4](https://www.pgadmin.org/download/)
+
+## Postgres.app
+This installs postgreSQL onto your computer, a GUI to view your databases, as well as the `psql` CLI to manage your databases. Follow the installation instructions on [Postgres.app](https://postgresapp.com/) and see the information below.
+
+**Views of the GUI**
+
+
+**Views of the PSQL CLI**
+
+* 1st Picture: 
+* 2nd Picture:
+* 3rd Picture:
+* 
+
+psql commands
+http://www.postgresqltutorial.com/psql-commands/
 
