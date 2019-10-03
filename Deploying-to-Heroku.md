@@ -1,0 +1,3 @@
+Deploying to Heroku is very simple. All the documentation needed is listed under the `Deploy` tab of the project page on Heroku. Because this project already uses Git, branches can be selectively uploaded, built, and deployed from the command line using git or the heroku cli with ease. 
+
+[Click here](https://devcenter.heroku.com/articles/git) to go to heroku's documentation on deploying your database.
