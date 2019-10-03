@@ -1,6 +1,6 @@
 # Before `npm run start`: 
 
-### 1. First Thing's First 
+## 1. First Thing's First 
 **Pre-requisites:** 
 * You need the ENV files for walkertreker and walkertrekker-api. 
 * You'll need your Dev Environment Set Up
@@ -12,10 +12,10 @@
 3. Drop in the relevant .env files to the respective projects
 4. If you don't already have it, install [Node.js](https://nodejs.org/en/)
 
-### 2. Discussion on the Environment Files
+## 2. Discussion on the Environment Files
 These hold sensitive data regarding the various accounts that walkertreker uses to work. That's why you had to ask someone at EyeCue Lab for them, why they are always in every project's .gitignore list, and not available on the remote Github repos. **The important file for connecting to the api is the .env file.**
 
-### 3. Getting Front-End Api Calls to Point to Your Local Api
+## 3. Getting Front-End Api Calls to Point to Your Local Api
 For **Walkertreker** the .env should have the following fields:
 * CLIENT_APP_KEY
 * DATABASE_URL
@@ -35,7 +35,7 @@ FRONT_END_ENDPOINT is used in `walkertreker/src/sagas.js` and in `walkertreker/s
 
 For example, Stuart has two local endpoints he uses: when he is at EyeCue Lab, he uses `"http://10.1.10.17:5000"`, and when he works from home he uses `"http://192.168.0.46:5000"`. **The port is always 5000.** This is because the server set up in walkertrekker-api, located at `walkertrekker-api/server.js`, listens on port 5000. 
 
-### 4. Getting Your Api to Point to Your Local Copy of the Database:
+## 4. Getting Your Api to Point to Your Local Copy of the Database:
 For **Walkertrekker-api**, the .env should have the following fields:
 * CLIENT_APP_KEY 
 * NODE_ENV
