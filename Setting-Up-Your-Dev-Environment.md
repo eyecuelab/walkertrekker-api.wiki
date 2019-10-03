@@ -25,7 +25,142 @@ There are a few ways to install PostgreSQL and a few different admin tools. Belo
 ## Postgres.app
 This installs postgreSQL onto your computer, a GUI to view your databases, as well as the `psql` CLI to manage your databases. Follow the installation instructions on [Postgres.app](https://postgresapp.com/) and see the information below.
 
-**Views of the GUI**
+### Using Postgres.app:
+* Open Postgres from its desktop/application icon
+* Or, open Postgres from Menu Bar 
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/postgres%5Cmenubar.png|alt=postgres-menu-bar]]
+
+* View and Select Databases with the GUI
+* Double clicking a database opens **Postgres' terminal interface** with that database loaded 
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/postgres%5Capp.png|alt=postgres-gui]]
+
+* **Postgres' terminal interface can also be accessed from the terminal by typing in `psql`** 
+* Check out this resource for [common commands](http://www.postgresqltutorial.com/psql-commands/)
+* **Orange Box:** `psql` command
+* **Yellow Box:** the psql cli automatically loads a database 
+* type `psql <name-of-db>` where <name-of-db> is any database in your system
+* **Red Box:** running `\l` loads a list of databases on the computer
+* **Pink Box:** run `quit` or `\q` to leave the psql cli
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/psql-cli.png|alt=psql-cli]]
+
+### From within the psql cli, run `\du` to show you a list of roles**
+
+* **Learning the available roles is important to configuring servers in pgAdmin4** 
+* **Psql "role" is equal to pgAdmin4 "user"** 
+* **Blue Box:** Enter into the psql cli
+* **Orange box:** run `\du`
+* **Green Box:** A list of roles
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/psql-POSTGRES-ROLES.png|alt=psql-roles]]
+
+### Create a New Local PostgreSQL Database Via Terminal
+
+* **Open terminal, and from any directory, outside of the psql cli, you should be able to run `createdb <your-name-here>`, where <your-name-here> is whatever you want to call your postgreSQL database**
+* **Green Box:** List of databases before adding a new one
+* **Orange Box:** Command to create a new database
+* **Pink Box:** List of databases with the new database added to the list.
+* **Blue Box:** Command to show a list of database inside the psql cli `\l`
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/psql-createdb.png|alt=psql-createdb]]
+
+## Create a new database now to hold your local copy of the walkertreker database
+### E.G.: `createdb walkertrekker`
+### YOU WILL NEED THIS LATER DOWN THE ROAD
+
+# 5. Setting Up pgAdmin4
+This is a GUI for PostgreSQL. [Install it](https://www.pgadmin.org/), and then look over the information below. This section will cover creating a new server group and creating a new server. 
+
+**_NOTE:_ pgAdmin4 asks for a password every time you open the window, and when you open up servers. Pick easy-to-remember passwords like "root"**
+
+## Creating a New Server Group
+* Doing this is mostly for organization
+* In the photo below the Server Group is "Servers"
+* Follow the pictures to set up a new server group
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/server-group-create-new.png|alt=create-new-server-group]] 
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/server-group-form-new.png|alt=create-new-server-group-form]]
+
+* **Green Arrow**: Points to the new server group
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/server-group-result.png|alt=create-new-server-group-result]]
+
+## Creating a New Server
+**This is crucial.** 
+
+**Why?** 
+
+* You need to do this to set up a local copy of the remote database
+* You need to do this to set up a connection to the remote database so that you can query, update or delete its contents.**
+
+In the photo below there are two servers:
+* "walkertrekker.herokuapp.com" is connected to the remote database hosted on Heroku
+* "walkertrekkerLOCAL" is the server that I created via pgAdmin4 following the directions below
+* **Follow the pictures below to create a new server**
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/create-server.png|alt=create-new-server]]
+
+**The create-new-server form** has two sections to fill out: **General** and **Connection**
+**In the General tab**, fill out the following field: 
+* **name**: add whatever name you would like.
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/create-server-form-general.png]]
+
+**In the Connection tab,** fill out the following fields: 
+* **Hostname/address:** "localhost"
+* **Port**: this is always "5432" this is the same port that Postgres.app creates the databases on
+* **Maintenance Database**: You can only put a database that already exists. **Put the name of the database you created earlier via terminal, the one that is going to hold the local copy of the walkertreker database.** 
+* **Username**: Here you need to put one of the roles from the psql list of roles that we got earlier by running `psql`, then `\du`. **YOU WILL NEED THIS LATER**
+* **Password**: make it easy
+* **HIT SAVE!** 
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/create-server-form-connection.png|alt=create-server-form-connection]]
+
+* **After you save your new server,** you should see your sidebar schema populate with it. 
+* **In the example below,** the server we created was called "WalkertrekkerLOCALcopy", and it contains most/all of the databases that are listed in Postgres.app. That is because they share the same port: 5432. 
+* **In the example below,** we can tell that the maintenance database was set to "Postgres", because it is highlighted in yellow. 
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/create-server-result.png|alt=create-server-result]]
+
+### And there you have it:
+### You should now have a newly created server that has a maintenance database that points to the database you created via terminal to hold your local copy of the walkertrekker database.
+
+# 6. Copy the Remote Database from Heroku And Upload It to pgAdmin5
+### Pre-requisites:
+* Download Heroku CLI
+* Have a Heroku account
+* You are added as a user to the Heroku walkertrekker project
+
+### Copy the database using Heroku cli
+* In terminal, navigate to your desktop
+* Run `heroku pg:backups:capture -a walkertrekker`
+* Run `heroku pg:backups:download -a walkertrekker`
+* **This will created a latest.dump file on your desktop**
+* Then run `pg_restore --verbose --clean --no-acl --no-owner -h localhost -U <myuser> -d <mydb> latest.dump`
+* **WHERE:**
+* **<myuser>:** is the postgres role corresponding to the username when you set up your local walkertreker server
+* **<mydb>:** is the name of the database you created in terminal to hold the copy of the walkertreker remote database. This should also correspond to the "maintenance database" you selected when set up your local walkertreker server.
+* **Navigate to pgAdmin4, open your local walkertreker server, and select the walkertreker database to see if the migration worked**
+
+* **If the migration worked, your schema should look something like the following picture:**
+* **Green Arrow:** Your local server on Port 5432
+* **Orange Arrow:** Your local database you created via terminal
+* **Purple Arrow:** "Schemas" is what hold the databse tables
+* **Yellow Arrow:** "Tables" holds all the tables
+* **Blue Arrow:** If you select any of the tables (in this case campaigns is selected), and then select the **small red box**, pgAdmin4 will display the contents of your selected table.
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/pgAdmin-display.png|alt=pgAdminDisplay]]
+
+
+
+# 7. Create a Local Server that Connects to the Remote Database
+**This is important because it allows you to query, update and delete contents of the remotely 
+
+# 8. Using pgAdmin4
+
 
 
 **Views of the PSQL CLI**
