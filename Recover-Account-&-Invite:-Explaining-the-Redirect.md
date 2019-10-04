@@ -35,11 +35,11 @@ This is self-explanatory.
 ## Change link in the walkertrekker-api code to the link to your gh-pages
 See the pictures below to find out where to change the redirect in the walkertrekker-api code.
 
-**`app/routes/campaign.js`**
+**`walkertrekker-api/app/routes/campaign.js`**
 
 [[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/campaign-redirec-link.png|alt=campaign-redirect]]
 
-**`app/routes/player.js`**
+**`walkertrekker-api/app/routes/player.js`**
 
 [[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/player-redirect-link.png|alt=player-redirect]]
 
