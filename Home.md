@@ -13,11 +13,12 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 * Making a Local Copy of the Remote Database: [here](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#5-setting-up-pgadmin4) and [here](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#6-copy-the-remote-database-from-heroku-and-upload-it-to-pgadmin4)
 * [Setting Up a Local Server Connection to The Remote DB](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#7-create-a-local-server-that-connects-to-the-remote-database)
 * [Navigating pgAdmin4: Tips and Tricks](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#8-using-pgadmin4-querrying-updating--deleting)
-* Explaining the Redirect
-* Events, Explained: Using CronRunnner & force random events
+* [Serving your Local Api](https://github.com/eyecuelab/walkertrekker-api/wiki/Serve-It-Up!)
+* [Explaining the Redirect](https://github.com/eyecuelab/walkertrekker-api/wiki/Recover-Account-&-Invite:-Explaining-the-Redirect)
+* [Events, Explained: Heroku's CronRunnner](https://github.com/eyecuelab/walkertreker/wiki/Events-Explained:-Heroku's-CronRunner)
 * Working with Postman/ApiDoc
-* Publishing to Heroku/Apidoc
-
+* [Publishing to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
+* Publishing the Api Doc?
 
 # Overview of the Stack:
 The Walkertrekker-api:
