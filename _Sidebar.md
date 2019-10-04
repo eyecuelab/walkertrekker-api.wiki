@@ -19,7 +19,7 @@
 * [What the Hey?](https://github.com/eyecuelab/walkertrekker-api/wiki/Recover-Account-&-Invite:-Explaining-the-Redirect#1-what-the-hey)
 * [What To Do?](https://github.com/eyecuelab/walkertrekker-api/wiki/Recover-Account-&-Invite:-Explaining-the-Redirect#2-what-to-do)
 
-4. [Events Explained: Heroku's CronRunner](https://github.com/eyecuelab/walkertrekker-api/wiki/Editing-Events-Explained:-Heroku's-CronRunner)
+4. [Events Explained: Heroku's CronRunner](https://github.com/eyecuelab/walkertrekker-api/wiki/Events-Explained:-Heroku's-CronRunner)
 
 5. [Deploying to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
 
