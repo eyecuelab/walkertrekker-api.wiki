@@ -126,7 +126,7 @@ In the photo below there are two servers:
 [[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/create-server-result.png|alt=create-server-result]]
 
 ### And there you have it:
-### You should now have a newly created server that has a maintenance database that points to the database you created via terminal to hold your local copy of the walkertrekker database.
+### You should now have a newly created server that has a maintenance database that points to the database you created via terminal to hold your local copy of the remote walkertrekker database. 
 
 # 6. Copy the Remote Database from Heroku And Upload It to pgAdmin4
 ### Pre-requisites:
@@ -195,8 +195,38 @@ Following the pictures below, replace the colored-box/word with the correspondin
 
 [[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/remote-create-server-advanced.png|alt=remote-heroku-server-advanced]]
 
-### You should now have a pgAdmin4 portal to the remote postgres database on Heroku that looks like this:
+### You should now have a pgAdmin4 portal to the remote postgres database on Heroku, as well as a local copy of the remote database. You pgAdmin4 schema should look like this:
 
-[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/remote-server-pgAdmin-db.png|alt=remote-server-pgAdmin4-schema]]
+* **Red Box:** Your server group
+* **Orange Arrow:** Remote server pointing to Heroku
+* **Green Arrow:** The remote Postgres database 
+* **Blue Arrow:** The server holding your local Postgres databases
+* **Pink Arrow:** The database you created to hold the copy of the remote database
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/pgAdminn-schema.png|alt=pgAdmin4-schema]]
 
 # 8. Using pgAdmin4: Querrying, Updating + Deleting
+A few how-tos regarding searching, updating and deleting table entries.
+
+### Search:
+* **Green Box:** The lightening symbol bring up the query command page.
+* **Big Pink Box:** shows an example of how to query. After you type in your query, you must hit the lightening symbol to execute.
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/pgAdmin-search.png|pgAdmin4-search]]
+
+### Edit & Save
+* Double clicking on a field will bring up the edit box.
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/pgAdmin-edit-doubleclick.png|pgAdmin4-edit]]
+
+* When You are done editing, the field will appear in bold. You need to hit the **Small Blue Box** shown in the picture below to save your changes.
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/pgAdmin-save.png|pgAdmin4-save]]
+
+### Delete
+* The example below show how to delete a player from the database via the **query command page**. 
+* **Pink Box:** After you type in your command, you need to hit the lightening button to execute.
+* **Orange Box:** Highlights the success output
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/pgAdmin-delete-player.png|alt=delete-player]]
+
+# 9. Next Steps
+
+### Head Over To [Serve It Up](https://github.com/eyecuelab/walkertrekker-api/wiki/Serve-It-Up!) for the final steps to running the api locally
