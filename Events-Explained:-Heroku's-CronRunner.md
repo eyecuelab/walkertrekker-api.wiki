@@ -35,6 +35,7 @@ Events are **_handled by CronRunner_** and described in **`walkertrekker-api/app
 * See CronRunner for scheduling.
 
 # 5. CronRunner
+CronRunner runs scheduled events throughout the day. It stores a file in the api, and at a specified time, runs the contents of that file. 
 **You access CronRunner through Heroku.**
 
 [[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/heroku-cronrunner.png|alt=heroku-cronrunner]]
