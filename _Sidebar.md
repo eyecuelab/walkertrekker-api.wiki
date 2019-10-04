@@ -19,4 +19,6 @@
 
 4. [Events Explained: Heroku's CronRunner](https://github.com/eyecuelab/walkertrekker-api/wiki/Editing-Events-Explained:-Heroku's-CronRunner)
 
-4. [Deploying to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
+5. [Deploying to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
+
+6. [A List of To-Dos!](https://github.com/eyecuelab/walkertrekker-api/wiki/A-list-of-To-Dos!)
