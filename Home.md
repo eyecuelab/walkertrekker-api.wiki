@@ -6,6 +6,8 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 
 **The hope is that if you follow along with this Wiki, step by step, you'll be pretty well off in terms of understanding this project. Check out the [walkertreker Wiki](https://github.com/eyecuelab/walkertreker/wiki) for everything about the front-end!**
 
+### The pictures throughout this wiki are linked to the `walkertrekker-api` branch called `api-doc-pics`
+
 # This Wiki Covers
 
 * [Setting Up Your Dev Environment](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment)
