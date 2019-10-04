@@ -10,7 +10,7 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 
 * [Setting Up Your Dev Environment](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment)
 * [Setting up A Local PostgreSQL Database](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#4-setting-up-postgresql)
-* Making a Local Copy of the Remote Database:[here](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#5-setting-up-pgadmin4) and [here](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#6-copy-the-remote-database-from-heroku-and-upload-it-to-pgadmin4)
+* Making a Local Copy of the Remote Database: [here](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#5-setting-up-pgadmin4) and [here](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#6-copy-the-remote-database-from-heroku-and-upload-it-to-pgadmin4)
 * [Setting Up a Local Server Connection to The Remote DB](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#7-create-a-local-server-that-connects-to-the-remote-database)
 * [Navigating pgAdmin4: Tips and Tricks](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#8-using-pgadmin4-querrying-updating--deleting)
 * Explaining the Redirect
