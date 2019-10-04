@@ -3,7 +3,7 @@
 ## 1. First Thing's First 
 **Pre-requisites:** 
 * You need the ENV files for walkertreker and walkertrekker-api. 
-* You'll need your Dev Environment Set Up
+* You'll need your [Dev Environment Set Up](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment)
  
 **After that, go ahead and:**
 
@@ -33,7 +33,11 @@ FRONT_END_ENDPOINT is used in `walkertreker/src/sagas.js` and in `walkertreker/s
 
 **2. When you set up a connection to your _local_ api, the endpoint will be `"http://<your-ip-address>:5000"`, and you will need to run your local copy of the api and database.**
 
-For example, Stuart has two local endpoints he uses: when he is at EyeCue Lab, he uses `"http://10.1.10.17:5000"`, and when he works from home he uses `"http://192.168.0.46:5000"`. **The port is always 5000.** This is because the server set up in walkertrekker-api, located at `walkertrekker-api/server.js`, listens on port 5000. 
+**For example:**
+
+Stuart has two local endpoints he uses: when he is at EyeCue Lab, he uses `"http://10.1.10.17:5000"`, and when he works from home he uses `"http://192.168.0.46:5000"`. **The port is always 5000.** This is because the server set up in walkertrekker-api, located at `walkertrekker-api/server.js`, listens on port 5000. 
+
+### Set the FRONT_END_ENDPOINT To Point to the Local API Now 
 
 ## 4. Getting Your Api to Point to Your Local Copy of the Database:
 For **Walkertrekker-api**, the .env should have the following fields:
@@ -51,6 +55,20 @@ For **Walkertrekker-api**, the .env should have the following fields:
 
 `DATABASE_URL = 'postgres://eyecuelab:pass@localhost:5432/walkertrekker'`
 * `postgres://` points to the postgres database 
-* `eyecuelab:` points to the computer's user
+* `eyecuelab:` points to the computer's user/postgres role
 * `pass@localhost:5432/` points to the localhost and port
 * `/walkertrekker` points to the name of the copy of the database that you've set up on your computer.
+
+**For example, if your...**
+* postgres role/computer user is `brooke`
+* The name of the database you created is `WalkerTrekerApiLocal`
+
+**Then your DATABSE_URL should look something like this:**
+
+`DATABASE_URL = 'postgres://brooke:pass@localhost:5432/WalkerTrekerApiLocal'`
+
+# `npm run start`
+
+### With all of the above in place, open run the Walkertrekker-api project terminal, and run `npm run start`
+
+### Good Luck!
