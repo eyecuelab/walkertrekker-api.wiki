@@ -31,13 +31,27 @@ Events are **_handled by CronRunner_** and described in **`walkertrekker-api/app
 # 4. reduceHunger
 ### **This event has a few purposes:**
 * Keeps you on your toes!
-* Runs every hour to reduce hunger by 1 point. Hunger is measured out of 100points. 
+* Runs every hour to reduce hunger by 1 point. Hunger is measured out of 100 points. 
 * See CronRunner for scheduling.
 
 # 5. CronRunner
 **You access CronRunner through Heroku.**
 
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/heroku-cronrunner.png|alt=heroku-cronrunner]]
 
+**Picutred below is the CronRunner homepage, with all the events listed:**
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/cron-runner.png|alt=cronrunner-home]]
+
+* **Pink Box:** shows the job detail
+* **Small Red Box:** hit the edit button to change the frequency of the event
+* **Note on testing:** hitting the test button tests that the event runs, but will not actually trigger the event on your phone 
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/CronRunner-job-detail.png|alt=cronrunner-job-detail]]
+
+**Red Box:** Change this value to run events at different times <-- this is how I tested events.
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/cronrunner-edit-job.png|alt=cronrunner-job-edit]]
 
 # 6. A Note on Scripts
 **Located at `walkertrekker-api/app/sched/scripts**, these scripts were useful to test push notifications, but do not reflect the complete event code that the actual events contain. 
