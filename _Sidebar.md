@@ -15,4 +15,6 @@
 * [Getting Api to Point to Local DB](https://github.com/eyecuelab/walkertrekker-api/wiki/Serve-It-Up!#4-getting-your-api-to-point-to-your-local-copy-of-the-database)
 * [`npm run start`](https://github.com/eyecuelab/walkertrekker-api/wiki/Serve-It-Up!#npm-run-start)
 
-3. [Deploying to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
+3. [Recover Account & Invite: Explaining the Redirect](https://github.com/eyecuelab/walkertrekker-api/wiki/Recover-Account-&-Invite:-Explaining-the-Redirect)
+
+4. [Deploying to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
