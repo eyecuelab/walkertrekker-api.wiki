@@ -17,4 +17,6 @@
 
 3. [Recover Account & Invite: Explaining the Redirect](https://github.com/eyecuelab/walkertrekker-api/wiki/Recover-Account-&-Invite:-Explaining-the-Redirect)
 
+4. [Events Explained: Heroku's CronRunner](https://github.com/eyecuelab/walkertreker/wiki/Events-Explained:-Heroku's-CronRunner)
+
 4. [Deploying to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
