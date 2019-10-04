@@ -18,7 +18,6 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 * [Events, Explained: Heroku's CronRunnner](https://github.com/eyecuelab/walkertreker/wiki/Events-Explained:-Heroku's-CronRunner)
 * Working with Postman/ApiDoc
 * [Publishing to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
-* Publishing the Api Doc?
 
 # Overview of the Stack:
 The Walkertrekker-api:
