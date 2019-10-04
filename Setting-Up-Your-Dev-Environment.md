@@ -120,15 +120,15 @@ In the photo below there are two servers:
 [[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/create-server-form-connection.png|alt=create-server-form-connection]]
 
 * **After you save your new server,** you should see your sidebar schema populate with it. 
-* **In the example below,** the server we created was called "WalkertrekkerLOCALcopy", and it contains most/all of the databases that are listed in Postgres.app. That is because they share the same port: 5432. 
-* **In the example below,** we can tell that the maintenance database was set to "Postgres", because it is highlighted in yellow. 
+* **Green Box:** the server we created was called "WalkertrekkerLOCALcopy", and it contains most/all of the databases that are listed in Postgres.app. That is because they share the same port: 5432. 
+* **Green Arrow:** we can tell that the maintenance database was set to "Postgres", because it is highlighted in yellow. 
 
 [[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/create-server-result.png|alt=create-server-result]]
 
 ### And there you have it:
 ### You should now have a newly created server that has a maintenance database that points to the database you created via terminal to hold your local copy of the walkertrekker database.
 
-# 6. Copy the Remote Database from Heroku And Upload It to pgAdmin5
+# 6. Copy the Remote Database from Heroku And Upload It to pgAdmin4
 ### Pre-requisites:
 * Download Heroku CLI
 * Have a Heroku account
@@ -139,10 +139,10 @@ In the photo below there are two servers:
 * Run `heroku pg:backups:capture -a walkertrekker`
 * Run `heroku pg:backups:download -a walkertrekker`
 * **This will created a latest.dump file on your desktop**
-* Then run `pg_restore --verbose --clean --no-acl --no-owner -h localhost -U <myuser> -d <mydb> latest.dump`
+* Then run `pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump`
 * **WHERE:**
-* **<myuser>:** is the postgres role corresponding to the username when you set up your local walkertreker server
-* **<mydb>:** is the name of the database you created in terminal to hold the copy of the walkertreker remote database. This should also correspond to the "maintenance database" you selected when set up your local walkertreker server.
+* **myuser:** is the postgres role corresponding to the username when you set up your local walkertreker server
+* **mydb:** is the name of the database you created in terminal to hold the copy of the walkertreker remote database. This should also correspond to the "maintenance database" you selected when set up your local walkertreker server.
 * **Navigate to pgAdmin4, open your local walkertreker server, and select the walkertreker database to see if the migration worked**
 
 * **If the migration worked, your schema should look something like the following picture:**
@@ -154,22 +154,49 @@ In the photo below there are two servers:
 
 [[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/pgAdmin-display.png|alt=pgAdminDisplay]]
 
-
-
 # 7. Create a Local Server that Connects to the Remote Database
-**This is important because it allows you to query, update and delete contents of the remotely 
+**This is important because it allows you to query, update and delete contents of the remote database hosted on Heroku.**
 
-# 8. Using pgAdmin4
+**We are going to create a new server in pgAdmin4 with information from Heroku** 
 
+## Get Information from Heroku
+* Login to your Heroku account and navigation to the walkertreker project
+* Your homepage should have the following options:
+* **Pink Box:** Navigate to CronRunner
+* **Orange Box:** Navigate to Postgres database
 
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/heroku-homepage.png|alt=heroku-homepage]]
 
-**Views of the PSQL CLI**
+* From the Heroku-Postgres homepage select "settings" highlighted by the **Orange Box**
 
-* 1st Picture: 
-* 2nd Picture:
-* 3rd Picture:
-* 
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/heroku-postgres-homepage.png|alt=heroku-postgres-homepage]]
 
-psql commands
-http://www.postgresqltutorial.com/psql-commands/
+* **Within the Settings tab**, select the view credentials in the **Red Box**
 
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/heroku-postgres-credentials.png|alt=heroku-postgres-credentials]]
+
+The credentials will detail the following information
+* Host
+* Database
+* User
+* Port
+* Passowrd
+* URI
+* Heroku CLI
+
+## Create new server on pgAdmin4
+Keeping the window up with the credentials, navigate back to pgAdmin4 and create a new Server.
+
+Following the pictures below, replace the colored-box/word with the corresponding key from the credentials list. 
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/remote-create-server-general.png|alt=remote-heroku-server-general]]
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/remote-create-server-connection.png|alt=remote-heroku-server-connection]]
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/remote-create-server-advanced.png|alt=remote-heroku-server-advanced]]
+
+### You should now have a pgAdmin4 portal to the remote postgres database on Heroku that looks like this:
+
+[[https://github.com/eyecuelab/walkertrekker-api/blob/api-doc-pics/remote-server-pgAdmin-db.png|alt=remote-server-pgAdmin4-schema]]
+
+# 8. Using pgAdmin4: Querrying, Updating + Deleting
