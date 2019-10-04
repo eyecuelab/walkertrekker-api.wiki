@@ -15,7 +15,7 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 * [Navigating pgAdmin4: Tips and Tricks](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment#8-using-pgadmin4-querrying-updating--deleting)
 * [Serving your Local Api](https://github.com/eyecuelab/walkertrekker-api/wiki/Serve-It-Up!)
 * [Explaining the Redirect](https://github.com/eyecuelab/walkertrekker-api/wiki/Recover-Account-&-Invite:-Explaining-the-Redirect)
-* [Events, Explained: Heroku's CronRunnner](https://github.com/eyecuelab/walkertreker/wiki/Events-Explained:-Heroku's-CronRunner)
+* [Events, Explained: Heroku's CronRunnner](https://github.com/eyecuelab/walkertrekker-api/wiki/Events-Explained:-Heroku's-CronRunner)
 * Working with Postman/ApiDoc
 * [Publishing to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
 
