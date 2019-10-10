@@ -27,7 +27,7 @@
 * [CronRunner](https://github.com/eyecuelab/walkertrekker-api/wiki/Events-Explained:-Heroku's-CronRunner#5-cronrunner)
 * [A Note on Scripts](https://github.com/eyecuelab/walkertrekker-api/wiki/Events-Explained:-Heroku's-CronRunner#6-a-note-on-scripts)
 
-5. [Postman](https://github.com/eyecuelab/walkertreker/wiki/Postman-Routes)
+5. [Postman](https://github.com/eyecuelab/walkertrekker-api/wiki/Postman-Routes)
 
 6. [Deploying to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
 
