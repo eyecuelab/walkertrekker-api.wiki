@@ -18,7 +18,7 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 * [Serving your Local Api](https://github.com/eyecuelab/walkertrekker-api/wiki/Serve-It-Up!)
 * [Explaining the Redirect](https://github.com/eyecuelab/walkertrekker-api/wiki/Recover-Account-&-Invite:-Explaining-the-Redirect)
 * [Events, Explained: Heroku's CronRunnner](https://github.com/eyecuelab/walkertrekker-api/wiki/Events-Explained:-Heroku's-CronRunner)
-* [Working with Postman](https://github.com/eyecuelab/walkertreker/wiki/Postman-Routes)
+* [Working with Postman](https://github.com/eyecuelab/walkertrekker-api/wiki/Postman-Routes)
 * [Publishing to Heroku](https://github.com/eyecuelab/walkertrekker-api/wiki/Deploying-to-Heroku)
 
 # Overview of the Stack:
